@@ -36,7 +36,7 @@
 | ⚡ Project / Repository | 🛠️ Tech Stack | ⭐ Stars | 🕒 Last Pushed |
 | :--- | :--- | :---: | :--- |
 | [**nightfall-subject-7**](https://github.com/rshamith777-cpu/nightfall-subject-7) `🔥 RECENT`<br><sub>3D survival horror laser shooter built with Three.js, React, TypeScript & V...</sub> | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> | ⭐ `0` | 🕒 `25 days ago` |
-| [**safestep-3d**](https://github.com/rshamith777-cpu/safestep-3d)<br><sub>Browser-native 3D elder-home fall-risk, 2:00 AM night-lighting & acoustic d...</sub> | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> | ⭐ `0` | 🕒 `25 days ago` |
+| [**safestep-3d**](https://github.com/rshamith777-cpu/safestep-3d)<br><sub>Browser-native 3D elder-home fall-risk, 2:00 AM night-lighting & acoustic d...</sub> | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> | ⭐ `0` | 🕒 `26 days ago` |
 | [**bolhisab**](https://github.com/rshamith777-cpu/bolhisab)<br><sub>Voice-first daily khata ledger for Indian small shops & chaiwalas. 10 Indic...</sub> | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> | ⭐ `0` | 🕒 `11/17/2026` |
 | [**ORACLE-SNT**](https://github.com/rshamith777-cpu/ORACLE-SNT)<br><sub>A post-quantum, side-channel-resistant 256-bit symmetric block cipher combi...</sub> | <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" /> | ⭐ `0` | 🕒 `11/15/2026` |
 | [**ArtemisLens**](https://github.com/rshamith777-cpu/ArtemisLens)<br><sub>🌑 NASA Space Apps Challenge 2026 — Lunar South Pole mission control & 6-DO...</sub> | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> | ⭐ `0` | 🕒 `11/15/2026` |
@@ -87,7 +87,7 @@
 | [**LinkSphere**](https://github.com/rshamith777-cpu/LinkSphere)<br><sub>**LinkSphere**: An AI-powered SaaS Link Intelligence Platform featuring sma...</sub> | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> | ⭐ `1` | 🕒 `6/14/2026` |
 | [**ChatSphere**](https://github.com/rshamith777-cpu/ChatSphere)<br><sub>An intelligent, client-side real-time workspace built with React & Vite. Po...</sub> | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> | ⭐ `1` | 🕒 `6/19/2026` |
 
-*Last auto-synchronized with GitHub on: `Fri, 25 Dec 2026 12:45:07 GMT`*
+*Last auto-synchronized with GitHub on: `Fri, 25 Dec 2026 22:15:59 GMT`*
 
 <!-- RECENT_REPOS:END -->
 
